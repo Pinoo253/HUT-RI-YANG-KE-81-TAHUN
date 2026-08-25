@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ruang digital perayaan HUT ke-81 Kemerdekaan Republik Indonesia.">
+  <title>Merah Putih 81 — Indonesia Tumbuh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar" aria-hidden="true"><span id="progress"></span></div>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Kembali ke beranda"><span class="brand-mark">ID</span><span>MERAH<br><b>PUTIH</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Navigasi utama">
+      <a href="#cerita">Cerita</a><a href="#linimasa">Linimasa</a><a href="#jelajah">Jelajah</a><a href="#rayakan">Rayakan</a>
+      <button class="icon-button" id="themeToggle" title="Ganti tema" aria-label="Ganti tema">☼</button>
+    </nav>
+  </header>
+
+  <main id="beranda">
+    <section class="hero">
+      <div class="hero-content reveal">
+        <p class="eyebrow">17 AGUSTUS 1945 — 2026</p>
+        <h1>Indonesia<br><em>tumbuh</em> bersama.</h1>
+        <p class="hero-copy">81 tahun merdeka adalah 81 tahun cerita, keberanian, dan langkah kecil yang menjadi besar ketika kita melakukannya bersama.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#cerita">Mulai menjelajah <span>↘</span></a><button class="text-button" id="shareButton">Bagikan kisah ini ↗</button></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi abstrak merah putih"><div class="sun"></div><div class="batik batik-one"></div><div class="batik batik-two"></div><div class="archipelago">INDONESIA</div><div class="hero-stamp">HUT<br><strong>81</strong><small>TAHUN</small></div></div>
+      <div class="scroll-hint">GULIR UNTUK MENJELAJAH <span>↓</span></div>
+    </section>
+
+    <section class="intro section" id="cerita">
+      <div class="section-label">01 / SEBUAH PERJALANAN</div>
+      <div class="intro-grid"><h2>Dari satu<br><span>nusa,</span><br>untuk semua.</h2><div><p class="lead">Kemerdekaan bukan titik akhir. Ia adalah ruang untuk terus belajar, mencipta, dan memastikan tidak ada satu pun yang tertinggal.</p><p>Di setiap sudut kepulauan, Indonesia punya cara sendiri untuk merayakan harapan. Dari gotong royong di kampung hingga inovasi di kota—semuanya adalah bagian dari cerita yang sama.</p><a class="underlined" href="#linimasa">Lihat perjalanan kita <span>→</span></a></div></div>
+    </section>
+
+    <section class="timeline section" id="linimasa">
+      <div class="section-label">02 / LINIMASA</div><div class="section-heading"><h2>81 tahun dalam<br><em>empat bab.</em></h2><p>Geser untuk menemukan momen yang membentuk kita.</p></div>
+      <div class="timeline-tabs" role="tablist"><button class="active" data-tab="1945">1945</button><button data-tab="1960">1960–1990</button><button data-tab="2000">2000–kini</button><button data-tab="2026">Hari ini</button></div>
+      <div id="timelineContent" class="timeline-card"></div>
+    </section>
+
+    <section class="gallery section" id="jelajah">
+      <div class="section-label">03 / JELAJAH NUSANTARA</div><div class="section-heading"><h2>Beragam tempat,<br><em>satu rumah.</em></h2><p>Keindahan Indonesia selalu punya cerita untuk dibawa pulang.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter galeri"><button class="active" data-filter="all">Semua</button><button data-filter="alam">Alam</button><button data-filter="budaya">Budaya</button><button data-filter="kota">Kota</button></div>
+      <div class="gallery-grid">
+        <article class="photo-card tall" data-category="alam" data-title="Raja Ampat, Papua Barat Daya" data-caption="Laut biru dan gugusan karst yang menjadi salah satu harta paling berharga Indonesia."><img loading="lazy" src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=1000&q=85" alt="Pemandangan laut tropis Raja Ampat"><div class="photo-overlay"><span>ALAM</span><h3>Raja Ampat</h3><b>↗</b></div></article>
+        <article class="photo-card" data-category="budaya" data-title="Candi Borobudur, Jawa Tengah" data-caption="Warisan yang mengingatkan bahwa karya terbaik dibangun oleh banyak tangan."><img loading="lazy" src="https://images.unsplash.com/photo-1596402184320-417e7178b2cd?auto=format&fit=crop&w=1000&q=85" alt="Candi Borobudur saat matahari terbit"><div class="photo-overlay"><span>BUDAYA</span><h3>Borobudur</h3><b>↗</b></div></article>
+        <article class="photo-card" data-category="kota" data-title="Jakarta, DKI Jakarta" data-caption="Kota yang tak pernah berhenti bergerak, tempat berbagai impian bertemu."><img loading="lazy" src="https://images.unsplash.com/photo-1555899434-94d1368aa2af?auto=format&fit=crop&w=1000&q=85" alt="Pemandangan kota Jakarta"><div class="photo-overlay"><span>KOTA</span><h3>Jakarta</h3><b>↗</b></div></article>
+        <article class="photo-card wide" data-category="alam" data-title="Bali, Indonesia" data-caption="Ruang untuk berhenti sejenak, merayakan keseimbangan, dan memulai lagi."><img loading="lazy" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=85" alt="Pura dan lanskap hijau Bali"><div class="photo-overlay"><span>ALAM</span><h3>Bali</h3><b>↗</b></div></article>
+      </div>
+    </section>
+
+    <section class="celebrate section" id="rayakan">
+      <div class="celebrate-copy"><div class="section-label light">04 / RAYAKAN HARI INI</div><h2>Semangatmu,<br><em>cerita kita.</em></h2><p>Jadikan kemerdekaan sebagai aksi sederhana yang terasa: bantu sekitar, dukung karya lokal, atau mulai sesuatu yang selama ini kamu tunda.</p><a class="button button-light" href="#aksi">Temukan inspirasinya <span>↓</span></a></div>
+      <div class="countdown-panel"><p>MENUJU 17 AGUSTUS 2027</p><div class="countdown" id="countdown"><div><strong>--</strong><span>HARI</span></div><i>:</i><div><strong>--</strong><span>JAM</span></div><i>:</i><div><strong>--</strong><span>MENIT</span></div><i>:</i><div><strong>--</strong><span>DETIK</span></div></div><div class="flag-waves"><span></span><span></span></div></div>
+    </section>
+
+    <section class="actions section" id="aksi"><div class="section-label">05 / LANGKAH KECIL</div><div class="section-heading"><h2>Merdeka untuk<br><em>berbuat.</em></h2><p>Pilih satu aksi hari ini. Tandai selesai, lalu teruskan energinya.</p></div><div class="action-grid"><button class="action-item" data-action><span>01</span><strong>Bangga produk lokal</strong><small>Belanja dari UMKM di sekitar</small><b>＋</b></button><button class="action-item" data-action><span>02</span><strong>Jaga ruang bersama</strong><small>Ambil tiga sampah di jalanmu</small><b>＋</b></button><button class="action-item" data-action><span>03</span><strong>Bagikan pengetahuan</strong><small>Ajarkan satu hal yang kamu bisa</small><b>＋</b></button></div><div class="quiz"><div><span class="eyebrow">KUIS KILAT</span><h3>Seberapa kenal kamu dengan Indonesia?</h3></div><button class="button button-dark" id="quizButton">Mulai kuis <span>→</span></button></div></section>
+  </main>
+  <footer><a class="brand" href="#beranda"><span class="brand-mark">ID</span><span>MERAH<br><b>PUTIH</b></span></a><p>Dirancang untuk merayakan Indonesia.<br>HUT ke-81 Republik Indonesia · 2026</p><p class="footer-right">Made with <span>♥</span> in Nusantara</p></footer>
+  <dialog id="photoModal"><button class="modal-close" aria-label="Tutup">×</button><img id="modalImage" alt=""><div><span id="modalTag"></span><h2 id="modalTitle"></h2><p id="modalCaption"></p></div></dialog>
+  <dialog id="quizModal"><button class="modal-close" aria-label="Tutup">×</button><div id="quizContent"></div></dialog>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
